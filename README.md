@@ -1,6 +1,6 @@
 # WeatherApp
 
-An early Python and Flask project by Johnson Yang, first committed to GitHub in January 2025. It displays current weather and temperatures in Celsius and Fahrenheit using [OpenWeather](https://openweathermap.org/).
+One of my earliest Python and Flask projects, originally developed before being uploaded to GitHub in January 2025. It displays current weather and temperatures in Celsius and Fahrenheit using [OpenWeather](https://openweathermap.org/).
 
 The weather app lives in [Project Experiment](Project%20Experiment/). The rest of the repository includes the original [Flask-Backbone](https://github.com/abstractkitchen/flask-backbone) starter and early Python exercises.
 
